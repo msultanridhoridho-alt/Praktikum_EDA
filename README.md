@@ -37,8 +37,8 @@ Proyek ini dibuat untuk memenuhi tugas mata kuliah **KMTI21133** pada Program St
 | --- | --- | --- |
 | M1 – Data Understanding | Alfandi Panca Saputra | Memahami struktur, isi, dan karakteristik dataset. |
 | M2 – Data Quality dan Cleaning | Alfandi Panca Saputra | Memeriksa kualitas data, missing values, data duplikat, serta melakukan pembersihan data. |
-| M3 – Univariate Analysis | Muhammad Sultan Ridho | Menganalisis setiap variabel secara terpisah, meliputi distribusi numerik, variabel kategorikal, visualisasi, dan identifikasi outlier. |
-| M4 – Multivariate Analysis | Dzakwan Abdur Rasyid | Menganalisis hubungan dan pola antarvariabel dalam dataset. |
+| M3 – Analisis Univariat, Bivariat, dan Multivariat | Muhammad Sultan Ridho dan Dzakwan Abdur Rasyid | Menganalisis distribusi, outlier, dan hubungan antarvariabel. |
+| M4 – Perbandingan Python dan KNIME | Muhammad Sultan Ridho | Membandingkan hasil analisis Python dan KNIME. |
 | M5 – Advanced Analysis | Mumtaaz Abdurrahman | Melakukan analisis lanjutan dan membantu dokumentasi hasil proyek. |
 
 ## Latar Belakang
@@ -72,7 +72,7 @@ Tujuan dari proyek ini adalah:
 | Jumlah Kolom Fisik Data Mentah | 7 (termasuk kolom indeks tambahan) |
 | Periode Data | 2 Januari 2021 – 30 September 2022 |
 | Lisensi/Keterangan Hak Cipta | Data files © Original Authors |
-| Tanggal Pengunduhan | [Isi tanggal pengunduhan dataset] |
+| Tanggal Pengunduhan | — |
 
 **Catatan lisensi:** Keterangan "Data files © Original Authors" merupakan pemberitahuan hak cipta, bukan pernyataan bahwa dataset menggunakan lisensi terbuka seperti MIT atau CC BY.
 
@@ -112,17 +112,17 @@ Bakery-Sales-EDA/
 │
 ├── data/
 │   ├── raw/
-│   │   └── bakery_sales.csv
+│   │   └── Bakery sales.csv
 │   │
 │   └── processed/
-│       └── cleaned_bakery_sales.csv
+│       └── bakery_bersih.csv
 │
 ├── notebooks/
-│   ├── 01_data_quality.ipynb
-│   ├── 02_data_cleaning.ipynb
-│   ├── 03_univariate_analysis.ipynb
-│   ├── 04_multivariate_analysis.ipynb
-│   └── 05_advanced_analysis.ipynb
+│   ├── 01_quality.ipynb
+│   ├── 02_cleaning.ipynb
+│   ├── 03_univariate.ipynb
+│   ├── 04_multivariate.ipynb
+│   └── 05_advanced.ipynb
 │
 ├── knime/
 │
@@ -130,3 +130,4 @@ Bakery-Sales-EDA/
 │   └── figures/
 │
 └── README.md
+```

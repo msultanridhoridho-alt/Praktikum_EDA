@@ -72,7 +72,10 @@ Tujuan dari proyek ini adalah:
 | Jumlah Kolom Fisik Data Mentah | 7 (termasuk kolom indeks tambahan) |
 | Periode Data | 2 Januari 2021 – 30 September 2022 |
 | Lisensi/Keterangan Hak Cipta | Data files © Original Authors |
-| Tanggal Pengunduhan | — |
+| Tanggal Penggunaan Data | 12 Oktober 2026 |
+| Tanggal Pengunduhan | Belum tercatat. |
+
+**Sitasi:** Gimbert, M. (tanpa tahun). *French Bakery Daily Sales* [Dataset]. Kaggle. https://www.kaggle.com/datasets/matthieugimbert/french-bakery-daily-sales
 
 **Catatan lisensi:** Keterangan "Data files © Original Authors" merupakan pemberitahuan hak cipta, bukan pernyataan bahwa dataset menggunakan lisensi terbuka seperti MIT atau CC BY.
 
@@ -127,7 +130,17 @@ Bakery-Sales-EDA/
 ├── knime/
 │
 ├── reports/
+│   ├── data_quality_report.docx
 │   └── figures/
 │
+├── cleaning_log.md
+├── cek_m2.py
 └── README.md
 ```
+
+## Menjalankan M2
+
+1. Ekstrak proyek. Simpan CSV asli dari Kaggle di `data/raw/Bakery sales.csv` tanpa mengubah isinya. Folder ini khusus lokal. Bila file sudah dilacak Git, aturan .gitignore tidak menghentikan pelacakan sebelumnya.
+2. Pasang dependensi dengan `python -m pip install -r requirements.txt`. Untuk Colab, gunakan folder `MyDrive/EDA/Bakery-Sales-EDA`.
+3. Jalankan semua sel 01_quality lalu 02_cleaning dari awal. Hasil acuan adalah 231.511 baris dan 9 kolom di `data/processed/bakery_bersih.csv`. Gunakan file hasil ini untuk M3 dan M4.
+4. Dari akar proyek jalankan `python cek_m2.py`. Baca [laporan M2](reports/data_quality_report.docx) dan [catatan pembersihan](cleaning_log.md). Pemeriksa hanya menilai kelengkapan.

@@ -1,0 +1,20 @@
+
+# Lingkungan Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Berkas sistem
+.DS_Store
+Thumbs.db
+
+# KNIME
+knime/*/tmp/
+*.knwf.lock
+
+# Simpan sumber hanya di komputer lokal.
+data/raw/

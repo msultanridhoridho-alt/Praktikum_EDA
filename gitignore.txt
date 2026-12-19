@@ -1,4 +1,3 @@
-# Salin isi berkas ini menjadi .gitignore di akar repositori
 
 # Lingkungan Python
 .venv/
@@ -25,3 +24,4 @@ knime/*/tmp/
 # JANGAN abaikan berkas berikut -- keduanya wajib ada di repositori:
 #   data/raw/      (data asli, bukti keterlacakan)
 #   data/processed/ (hasil pembersihan)
+

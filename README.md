@@ -288,20 +288,11 @@ data/raw/Bakery sales.csv
 
 ### B. Menjalankan melalui Google Colab
 
-1. Unduh dan ekstrak repositori proyek.
-2. Buka Google Drive.
-3. Buat folder bernama `EDA`.
-4. Simpan folder proyek dengan nama `Bakery-Sales-EDA`.
-5. Pastikan struktur folder proyek tetap dipertahankan.
-6. Buka notebook melalui Google Colab.
-7. Berikan akses Google Drive ketika diminta.
-8. Jalankan seluruh sel notebook secara berurutan.
+1. Ekstrak repositori lengkap. Simpan folder proyek di Google Drive dengan nama `MyDrive/EDA/Bakery-Sales-EDA`. Pastikan folder ini langsung berisi `data` dan `notebooks`.
+2. Buka notebook di Colab. Di panel **Files**, pilih **Mount Drive** dan izinkan akses. Ulangi saat memakai runtime baru.
+3. Dari direktori kerja bawaan Colab, jalankan notebook 01 sampai 05 secara berurutan. Notebook 02 menghasilkan `data/processed/bakery_bersih.csv` untuk notebook 03–05.
 
-Lokasi folder yang digunakan dalam Google Colab:
-
-```text
-/content/drive/MyDrive/EDA/Bakery-Sales-EDA
-```
+Notebook mencari folder `data` dari direktori kerja, lalu dari induknya jika berada di `notebooks`. Jika belum ditemukan, notebook memeriksa `drive/MyDrive/EDA/Bakery-Sales-EDA` relatif terhadap direktori kerja. Di JupyterLab lokal, Google Drive tidak diperlukan.
 
 ### C. Menjalankan melalui JupyterLab
 
